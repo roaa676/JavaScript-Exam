@@ -1,0 +1,77 @@
+[
+  {
+    "question": "Which keyword is used to declare a variable that can be reassigned?",
+    "options": ["const", "let", "static", "final"],
+    "answer": 1
+  },
+  {
+    "question": "What is the output of typeof 'Hello'?",
+    "options": ["text", "string", "char", "object"],
+    "answer": 1
+  },
+  {
+    "question": "Which symbol is used for a single-line comment in JavaScript?",
+    "options": ["<!-- -->", "#", "//", "**"],
+    "answer": 2
+  },
+  {
+    "question": "Which method adds an item to the end of an array?",
+    "options": ["push()", "pop()", "shift()", "join()"],
+    "answer": 0
+  },
+  {
+    "question": "What is the result of 5 + '5'?",
+    "options": ["10", "55", "Error", "NaN"],
+    "answer": 1
+  },
+  {
+    "question": "Which value means a variable has been declared but has no value assigned?",
+    "options": ["null", "false", "undefined", "0"],
+    "answer": 2
+  },
+  {
+    "question": "Which operator checks both value and data type?",
+    "options": ["=", "==", "===", "!="],
+    "answer": 2
+  },
+  {
+    "question": "How do you write a function in JavaScript?",
+    "options": ["function myFunction() {}", "def myFunction() {}", "func myFunction() {}", "create myFunction() {}"],
+    "answer": 0
+  },
+  {
+    "question": "Which method selects an HTML element by its id?",
+    "options": ["document.queryAll()", "document.getElementById()", "document.getClass()", "document.findId()"],
+    "answer": 1
+  },
+  {
+    "question": "Which array method removes the last item?",
+    "options": ["push()", "shift()", "pop()", "slice()"],
+    "answer": 2
+  },
+  {
+    "question": "Which keyword is used to stop a loop?",
+    "options": ["stop", "exit", "break", "return"],
+    "answer": 2
+  },
+  {
+    "question": "What does Boolean(0) return?",
+    "options": ["true", "false", "0", "undefined"],
+    "answer": 1
+  },
+  {
+    "question": "Which event happens when a user clicks an HTML element?",
+    "options": ["change", "mouseover", "click", "submit"],
+    "answer": 2
+  },
+  {
+    "question": "Which method converts a JSON string into a JavaScript object?",
+    "options": ["JSON.stringify()", "JSON.parse()", "JSON.object()", "JSON.convert()"],
+    "answer": 1
+  },
+  {
+    "question": "Which keyword is used to handle errors with try/catch?",
+    "options": ["error", "throw", "catch", "finally"],
+    "answer": 2
+  }
+]

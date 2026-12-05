@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Exam</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <div id="container">
+        <h1>JS Exam</h1>
+        <div id="starter">
+            <input type="text" id="user" placeholder="Enter your name">
+            <button id="starter-btn"> Start Exam</button>
+        </div>
+        <div id="exam" hidden>
+            <p>Time: <span id="timer">15:00</span></p>
+            <h3 id="question"></h3>
+            <div id="options"></div>
+            <button id="prev-btn">Previous</button>
+            <button id="next-btn">Next</button>
+            <button id="submit-btn">Submit</button>
+        </div>
+        <div id="result" hidden>
+            <h2 id="score"></h2>
+        </div>
+    </div>
+</body>
+
+</html>
